@@ -1,16 +1,16 @@
 import { createClient } from '@vercel/kv';
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 
-// As per guideline, the KV store should be named "taskmanager"
-const API_URL = process.env.TASKMANAGER_KV_REST_API_URL;
-const API_TOKEN = process.env.TASKMANAGER_KV_REST_API_TOKEN;
+// The Vercel KV store should be named "weighthaha" to match the app.
+const API_URL = process.env.WEIGHTHAHA_KV_REST_API_URL;
+const API_TOKEN = process.env.WEIGHTHAHA_KV_REST_API_TOKEN;
 
 // As per guideline, [app_name]_app_data
 const DATA_KEY = 'weighthaha_app_data';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (!API_URL || !API_TOKEN) {
-    return res.status(500).json({ error: 'Server KV configuration error. Please ensure KV store is connected and named "taskmanager".' });
+    return res.status(500).json({ error: 'Server KV configuration error. Please ensure the KV store is connected and named "weighthaha".' });
   }
 
   const kv = createClient({ url: API_URL, token: API_TOKEN });
