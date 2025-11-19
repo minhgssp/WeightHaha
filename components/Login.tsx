@@ -44,9 +44,8 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
         <div className="h-screen bg-gray-950 flex items-center justify-center p-4">
             <div className="w-full max-w-sm bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-xl shadow-2xl p-8 space-y-8">
                 <div className="text-center">
-                    <img src="/vite.svg" alt="logo" className="w-16 h-16 mx-auto mb-4"/>
                     <h1 className="text-3xl font-bold text-white">Weight Tracker</h1>
-                    <p className="text-gray-400 mt-2">Welcome back</p>
+                    <p className="text-gray-400 mt-2">Theo dõi cân nặng, đặt mục tiêu và nhận phân tích từ AI.</p>
                 </div>
                 
                 <form onSubmit={handlePremiumLogin} className="space-y-6">
@@ -93,9 +92,9 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
                     <UserIcon className="w-5 h-5"/>
                     Continue as Guest
                 </button>
-                 <p className="text-xs text-gray-500 text-center">
-                    Guest data is stored only in your browser.
-                </p>
+                 <div className="mt-4 text-center text-xs text-amber-400 bg-amber-950/50 border border-amber-800 rounded-md p-2">
+                    <strong>Lưu ý:</strong> Dữ liệu của khách (Guest) chỉ được lưu trữ trên trình duyệt này.
+                </div>
             </div>
         </div>
     );
